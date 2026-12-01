@@ -1,0 +1,9 @@
+﻿.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.env
+*.venv/
+venv/
+bug_report_*.md
+generated_tests_*.py
+test_execution_*.txt
